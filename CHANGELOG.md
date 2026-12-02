@@ -2,6 +2,19 @@
 
 Changelog of rimfrost-template-regel-maskinell.
 
+## 1.3.0 (2026-12-02)
+
+### Features
+
+-  bump rimfrost-framework-regel-maskinell to 1.3.0 and rimfrost-framework-regel to 1.7.1 ([0a33e](https://github.com/Forsakringskassan/rimfrost-template-regel-maskinell/commit/0a33eacad946935) Ulf Slunga)  
+
+### Dependency updates
+
+- update forsakringskassan/rimfrost-framework-regel action to v1.7.0 ([22a49](https://github.com/Forsakringskassan/rimfrost-template-regel-maskinell/commit/22a497d46f49906) renovate[bot])  
+- update forsakringskassan/rimfrost-framework-regel action to v1.6.2 ([1e5eb](https://github.com/Forsakringskassan/rimfrost-template-regel-maskinell/commit/1e5eb6ee3e0bcde) renovate[bot])  
+- update forsakringskassan/.github digest to 1c8b290 ([dc62a](https://github.com/Forsakringskassan/rimfrost-template-regel-maskinell/commit/dc62a7823c0df58) renovate[bot])  
+## rimfrost-1_3 (2026-11-20)
+
 ## 1.2.0 (2026-11-20)
 
 ### Features
